@@ -1,0 +1,167 @@
+/* el . en este caso es para referenciar que elemento ocupo, ejemplo class="class" en html */
+.caja {
+    background-color: cyan;
+    min-width: 200px;
+    height: 200px;
+}
+
+.caja-adentro {
+    background-color: black;
+    width: 100px;
+    height: 100px;
+}
+
+ol,
+ul {
+    font-size: 40px;
+}
+
+ul {
+    /* list-style-type: circle; */
+    list-style-image: url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+
+}
+
+ol {
+    /* list-style-type: lower-alpha;
+    list-style-position: inside; */
+    list-style: square inside url('mallinkhttps://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+
+}
+
+.imagen {
+    width: 600px;
+    height: 400px;
+    opacity: 0.6;
+}
+
+.caja-borde {
+    background-color: teal;
+    width: 400px;
+    height: 300px;
+    /* border-style: solid;
+    border-width: 20px;
+    border-color: rgb(121, 100, 100);
+    border-top-style: dotted;
+    border-left-style: double; */
+    border: greenyellow solid 20px;
+    border-radius: 20px;
+}
+
+.titulo {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: purple;
+    text-align: center;
+    font-weight: bold;
+}
+
+#titulo {
+    color: orange;
+}
+
+div p {
+    color: red;
+    font-size: 30px;
+}
+
+div .parrafo {
+    color: blue;
+    font-size: 40px;
+}
+
+/* > es para indicar que debe ser hijo de section  */
+section>.parrafo {
+    color: blue;
+    font-size: 40px;
+}
+
+h2+h3 {
+    color: green;
+    font-size: 25px;
+}
+
+/* ~ es para aplicar el estilo a los h1 que siguen despues del h3*/
+h3~h1 {
+    text-decoration: underline;
+}
+
+.contenedor-pseudoclase>a {
+    font-size: 50px;
+}
+
+a:link {
+    color: green;
+}
+
+a:visited {
+    color: red;
+}
+
+a:hover {
+    color: purple;
+}
+
+a:active {
+    color: yellow;
+}
+
+.estructurales{
+    color: deeppink;
+    list-style: none;
+}
+
+.estructurales li:first-child{
+    color: green;
+}
+
+.estructurales li:last-child{
+    color: blue;
+}
+
+.estructurales li:nth-child(4){
+    color: purple;
+}
+
+.pseudo-elemento::first-line{
+    font-size: 80px;
+    color: black;
+}
+
+.pseudo-elemento::before{
+    content: url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+}
+.pseudo-elemento::after{
+    content: url('https://img.icons8.com/?size=16&id=121551&format=png&color=000000');
+}
+
+.unidades {
+    background-color: lightgreen;
+    font-size: 40px;
+    width: 500px;
+}
+
+.unidad-pixel{
+    background-color: lightcoral;
+    width: 200px;
+}
+
+.unidad-em{
+    background-color: blue;
+    width: 8em;
+}
+
+.unidad-rem{
+    background-color: orange;
+    width: 8rem;
+}
+
+.unidad-vw{
+    background-color: pink;
+    width: 50vw;
+}
+
+.unidad-vh{
+    background-color: green;
+    width: 50vh;
+}
